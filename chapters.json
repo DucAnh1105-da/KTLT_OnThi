@@ -1,0 +1,188 @@
+{
+  "course": {
+    "code": "KTLT-CK",
+    "title": "Kỹ thuật lập trình cơ kỹ thuật",
+    "shortTitle": "Ôn thi KTLT",
+    "description": "Ngân hàng câu hỏi và hệ thống luyện tập, thi thử được xây dựng từ tài liệu Kỹ thuật lập trình cơ kỹ thuật.",
+    "version": "1.0.0",
+    "updatedAt": "12/12/2026",
+    "language": "tiếng Việt",
+    "totalQuestions": 133,
+    "chapters": 9,
+    "sourceDocument": {
+      "file": "Lý thuyết KTLT.pdf",
+      "pages": 284,
+      "tocEntries": 211
+    }
+  },
+  "chapters": [
+    {
+      "number": "1",
+      "title": "Giới thiệu về máy tính và lập trình",
+      "pageRange": "tr. 7–21",
+      "summary": "Khái niệm máy tính, cấu tạo, các hệ đếm, phép toán luận lý, ngôn ngữ lập trình và vai trò của lập trình trong kỹ thuật.",
+      "questionCount": 9,
+      "topics": [
+        "Các hệ đếm",
+        "Phép toán luận lý",
+        "Khái niệm máy tính",
+        "Cấu tạo máy tính",
+        "Phần cứng và phần mềm",
+        "Ngôn ngữ lập trình",
+        "Vai trò của lập trình"
+      ]
+    },
+    {
+      "number": "2",
+      "title": "Kiểu dữ liệu và cấu trúc dữ liệu Python",
+      "pageRange": "tr. 22–59",
+      "summary": "Biến, kiểu số/logic/chuỗi, chuyển đổi kiểu, toán tử, list, tuple, set, dictionary, indexing/slicing, mutable/immutable, sắp xếp.",
+      "questionCount": 30,
+      "topics": [
+        "Cấu trúc dữ liệu",
+        "List",
+        "Dictionary",
+        "Set",
+        "Biến và quy tắc đặt tên",
+        "Kiểu số",
+        "Kiểu chuỗi",
+        "Chuyển đổi kiểu",
+        "Tuple",
+        "Mutable và immutable",
+        "Chuỗi",
+        "Sắp xếp"
+      ]
+    },
+    {
+      "number": "3",
+      "title": "Cấu trúc điều khiển và xử lý thuật toán",
+      "pageRange": "tr. 62–72",
+      "summary": "Rẽ nhánh if/elif/else, vòng lặp for/while, break/continue/pass, list comprehension, các kỹ thuật tính tổng/đếm/cực trị, lưu đồ.",
+      "questionCount": 18,
+      "topics": [
+        "Cấu trúc lặp",
+        "Kỹ thuật xử lý thuật toán",
+        "Cấu trúc rẽ nhánh",
+        "List comprehension",
+        "Lưu đồ thuật toán"
+      ]
+    },
+    {
+      "number": "4",
+      "title": "Hàm và tổ chức chương trình",
+      "pageRange": "tr. 75–88",
+      "summary": "Định nghĩa hàm, tham số/đối số, return, giá trị mặc định, phạm vi biến, đệ quy, lambda, built-in, module/package, ngoại lệ.",
+      "questionCount": 12,
+      "topics": [
+        "Xây dựng hàm",
+        "Tham số và đối số",
+        "Giá trị mặc định",
+        "Lệnh return",
+        "Phạm vi biến",
+        "Lambda",
+        "Hàm đệ quy",
+        "Các hàm built-in",
+        "Module và import",
+        "Xử lý ngoại lệ",
+        "Tham số biến đổi",
+        "Tổ chức chương trình"
+      ]
+    },
+    {
+      "number": "5",
+      "title": "Lập trình hướng đối tượng (OOP)",
+      "pageRange": "tr. 92–111",
+      "summary": "Class/object, attribute/method, constructor/self, kế thừa, đóng gói, đa hình, composition, class/static method, special methods, ứng dụng cơ học.",
+      "questionCount": 18,
+      "topics": [
+        "Constructor và self",
+        "Các kỹ thuật nâng cao",
+        "Class và Object",
+        "Special methods",
+        "Instance và class attributes",
+        "Encapsulation",
+        "Inheritance",
+        "Method overriding",
+        "Polymorphism",
+        "Composition",
+        "Class method và static method",
+        "Quan hệ giữa các đối tượng"
+      ]
+    },
+    {
+      "number": "6",
+      "title": "Tính toán số với NumPy",
+      "pageRange": "tr. 115–137",
+      "summary": "ndarray, khởi tạo mảng, shape/ndim/dtype, indexing/slicing, reshape/transpose, ghép/tách, broadcasting, vectorization, thống kê, numpy.linalg.",
+      "questionCount": 14,
+      "topics": [
+        "Khởi tạo mảng",
+        "Shape, ndim và dtype",
+        "Thao tác với mảng",
+        "Tính toán số",
+        "NumPy và ndarray",
+        "Reshape và transpose",
+        "Ghép và tách mảng",
+        "Broadcasting",
+        "Đại số tuyến tính",
+        "Vectorization"
+      ]
+    },
+    {
+      "number": "7",
+      "title": "Tính toán khoa học với SciPy",
+      "pageRange": "tr. 140–157",
+      "summary": "Giải phương trình phi tuyến, nội suy, tích phân số, giải phương trình vi phân, tối ưu hóa và ứng dụng cơ học.",
+      "questionCount": 10,
+      "topics": [
+        "Tổng quan SciPy",
+        "Tích phân số",
+        "Giải phương trình",
+        "Nội suy dữ liệu",
+        "Giải phương trình vi phân",
+        "Tối ưu hóa",
+        "Ứng dụng cơ học kỹ thuật",
+        "Giải phương trình phi tuyến"
+      ]
+    },
+    {
+      "number": "8",
+      "title": "Trực quan hóa dữ liệu với Matplotlib",
+      "pageRange": "tr. 159–175",
+      "summary": "Figure/Axes, pyplot, đồ thị đường/scatter/bar/histogram, tùy chỉnh, subplots, đồ thị kỹ thuật, animation, lưu xuất.",
+      "questionCount": 10,
+      "topics": [
+        "Giới thiệu Matplotlib",
+        "Pyplot",
+        "Biểu diễn dữ liệu",
+        "Tùy chỉnh đồ thị",
+        "Subplots",
+        "Định dạng đồ thị",
+        "Đồ thị chuyển vị",
+        "Mô phỏng chuyển động",
+        "Biểu diễn dữ liệu nhiều đại lượng",
+        "Trực quan hóa dữ liệu kỹ thuật"
+      ]
+    },
+    {
+      "number": "9",
+      "title": "GUI, File I/O và ứng dụng kỹ thuật",
+      "pageRange": "tr. 177–198",
+      "summary": "Đọc/ghi tệp TXT/CSV/Excel, xử lý đầu vào, Tkinter và widget, layout, event, tổ chức ứng dụng, kiểm tra lỗi, ví dụ.",
+      "questionCount": 12,
+      "topics": [
+        "Đọc và ghi tệp",
+        "File CSV",
+        "File Excel",
+        "Tkinter",
+        "Layout: pack, grid, place",
+        "Event handling",
+        "Tổ chức ứng dụng kỹ thuật",
+        "File TXT",
+        "Xử lý dữ liệu đầu vào",
+        "Xuất kết quả tính toán",
+        "Ví dụ ứng dụng"
+      ]
+    }
+  ]
+}

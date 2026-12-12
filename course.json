@@ -1,0 +1,16 @@
+{
+  "code": "KTLT-CK",
+  "title": "Kỹ thuật lập trình cơ kỹ thuật",
+  "shortTitle": "Ôn thi KTLT",
+  "description": "Ngân hàng câu hỏi và hệ thống luyện tập, thi thử được xây dựng từ tài liệu Kỹ thuật lập trình cơ kỹ thuật.",
+  "version": "1.0.0",
+  "updatedAt": "12/12/2026",
+  "language": "tiếng Việt",
+  "totalQuestions": 133,
+  "chapters": 9,
+  "sourceDocument": {
+    "file": "Lý thuyết KTLT.pdf",
+    "pages": 284,
+    "tocEntries": 211
+  }
+}

@@ -1,0 +1,756 @@
+{
+  "course": {
+    "code": "KTLT-CK",
+    "title": "Kỹ thuật lập trình cơ kỹ thuật",
+    "shortTitle": "Ôn thi KTLT",
+    "description": "Ngân hàng câu hỏi và hệ thống luyện tập, thi thử được xây dựng từ tài liệu Kỹ thuật lập trình cơ kỹ thuật.",
+    "version": "1.0.0",
+    "updatedAt": "12/12/2026",
+    "language": "tiếng Việt",
+    "totalQuestions": 133,
+    "chapters": 9,
+    "sourceDocument": {
+      "file": "Lý thuyết KTLT.pdf",
+      "pages": 284,
+      "tocEntries": 211
+    }
+  },
+  "chapters": [
+    {
+      "number": "1",
+      "title": "Giới thiệu về máy tính và lập trình",
+      "pageRange": "tr. 7–21",
+      "questionCount": 9,
+      "topics": [
+        {
+          "name": "Các hệ đếm",
+          "questionCount": 2,
+          "questionIds": [
+            "CH1-004",
+            "CH1-005"
+          ]
+        },
+        {
+          "name": "Phép toán luận lý",
+          "questionCount": 2,
+          "questionIds": [
+            "CH1-006",
+            "CH1-007"
+          ]
+        },
+        {
+          "name": "Khái niệm máy tính",
+          "questionCount": 1,
+          "questionIds": [
+            "CH1-001"
+          ]
+        },
+        {
+          "name": "Cấu tạo máy tính",
+          "questionCount": 1,
+          "questionIds": [
+            "CH1-002"
+          ]
+        },
+        {
+          "name": "Phần cứng và phần mềm",
+          "questionCount": 1,
+          "questionIds": [
+            "CH1-003"
+          ]
+        },
+        {
+          "name": "Ngôn ngữ lập trình",
+          "questionCount": 1,
+          "questionIds": [
+            "CH1-008"
+          ]
+        },
+        {
+          "name": "Vai trò của lập trình",
+          "questionCount": 1,
+          "questionIds": [
+            "CH1-009"
+          ]
+        }
+      ],
+      "source": "Lý thuyết KTLT.pdf"
+    },
+    {
+      "number": "2",
+      "title": "Kiểu dữ liệu và cấu trúc dữ liệu Python",
+      "pageRange": "tr. 22–59",
+      "questionCount": 30,
+      "topics": [
+        {
+          "name": "Cấu trúc dữ liệu",
+          "questionCount": 7,
+          "questionIds": [
+            "CH2-007",
+            "CH2-014",
+            "CH2-015",
+            "CH2-016",
+            "CH2-024",
+            "CH2-027",
+            "CH2-030"
+          ]
+        },
+        {
+          "name": "List",
+          "questionCount": 4,
+          "questionIds": [
+            "CH2-008",
+            "CH2-009",
+            "CH2-023",
+            "CH2-029"
+          ]
+        },
+        {
+          "name": "Dictionary",
+          "questionCount": 3,
+          "questionIds": [
+            "CH2-010",
+            "CH2-011",
+            "CH2-021"
+          ]
+        },
+        {
+          "name": "Set",
+          "questionCount": 3,
+          "questionIds": [
+            "CH2-012",
+            "CH2-013",
+            "CH2-022"
+          ]
+        },
+        {
+          "name": "Biến và quy tắc đặt tên",
+          "questionCount": 2,
+          "questionIds": [
+            "CH2-001",
+            "CH2-002"
+          ]
+        },
+        {
+          "name": "Kiểu số",
+          "questionCount": 2,
+          "questionIds": [
+            "CH2-003",
+            "CH2-004"
+          ]
+        },
+        {
+          "name": "Kiểu chuỗi",
+          "questionCount": 2,
+          "questionIds": [
+            "CH2-005",
+            "CH2-006"
+          ]
+        },
+        {
+          "name": "Chuyển đổi kiểu",
+          "questionCount": 2,
+          "questionIds": [
+            "CH2-017",
+            "CH2-026"
+          ]
+        },
+        {
+          "name": "Tuple",
+          "questionCount": 2,
+          "questionIds": [
+            "CH2-019",
+            "CH2-028"
+          ]
+        },
+        {
+          "name": "Mutable và immutable",
+          "questionCount": 1,
+          "questionIds": [
+            "CH2-018"
+          ]
+        },
+        {
+          "name": "Chuỗi",
+          "questionCount": 1,
+          "questionIds": [
+            "CH2-020"
+          ]
+        },
+        {
+          "name": "Sắp xếp",
+          "questionCount": 1,
+          "questionIds": [
+            "CH2-025"
+          ]
+        }
+      ],
+      "source": "Lý thuyết KTLT.pdf"
+    },
+    {
+      "number": "3",
+      "title": "Cấu trúc điều khiển và xử lý thuật toán",
+      "pageRange": "tr. 62–72",
+      "questionCount": 18,
+      "topics": [
+        {
+          "name": "Cấu trúc lặp",
+          "questionCount": 10,
+          "questionIds": [
+            "CH3-002",
+            "CH3-003",
+            "CH3-004",
+            "CH3-005",
+            "CH3-008",
+            "CH3-009",
+            "CH3-014",
+            "CH3-016",
+            "CH3-017",
+            "CH3-018"
+          ]
+        },
+        {
+          "name": "Kỹ thuật xử lý thuật toán",
+          "questionCount": 5,
+          "questionIds": [
+            "CH3-006",
+            "CH3-007",
+            "CH3-010",
+            "CH3-012",
+            "CH3-015"
+          ]
+        },
+        {
+          "name": "Cấu trúc rẽ nhánh",
+          "questionCount": 1,
+          "questionIds": [
+            "CH3-001"
+          ]
+        },
+        {
+          "name": "List comprehension",
+          "questionCount": 1,
+          "questionIds": [
+            "CH3-011"
+          ]
+        },
+        {
+          "name": "Lưu đồ thuật toán",
+          "questionCount": 1,
+          "questionIds": [
+            "CH3-013"
+          ]
+        }
+      ],
+      "source": "Lý thuyết KTLT.pdf"
+    },
+    {
+      "number": "4",
+      "title": "Hàm và tổ chức chương trình",
+      "pageRange": "tr. 75–88",
+      "questionCount": 12,
+      "topics": [
+        {
+          "name": "Xây dựng hàm",
+          "questionCount": 1,
+          "questionIds": [
+            "CH4-001"
+          ]
+        },
+        {
+          "name": "Tham số và đối số",
+          "questionCount": 1,
+          "questionIds": [
+            "CH4-002"
+          ]
+        },
+        {
+          "name": "Giá trị mặc định",
+          "questionCount": 1,
+          "questionIds": [
+            "CH4-003"
+          ]
+        },
+        {
+          "name": "Lệnh return",
+          "questionCount": 1,
+          "questionIds": [
+            "CH4-004"
+          ]
+        },
+        {
+          "name": "Phạm vi biến",
+          "questionCount": 1,
+          "questionIds": [
+            "CH4-005"
+          ]
+        },
+        {
+          "name": "Lambda",
+          "questionCount": 1,
+          "questionIds": [
+            "CH4-006"
+          ]
+        },
+        {
+          "name": "Hàm đệ quy",
+          "questionCount": 1,
+          "questionIds": [
+            "CH4-007"
+          ]
+        },
+        {
+          "name": "Các hàm built-in",
+          "questionCount": 1,
+          "questionIds": [
+            "CH4-008"
+          ]
+        },
+        {
+          "name": "Module và import",
+          "questionCount": 1,
+          "questionIds": [
+            "CH4-009"
+          ]
+        },
+        {
+          "name": "Xử lý ngoại lệ",
+          "questionCount": 1,
+          "questionIds": [
+            "CH4-010"
+          ]
+        },
+        {
+          "name": "Tham số biến đổi",
+          "questionCount": 1,
+          "questionIds": [
+            "CH4-011"
+          ]
+        },
+        {
+          "name": "Tổ chức chương trình",
+          "questionCount": 1,
+          "questionIds": [
+            "CH4-012"
+          ]
+        }
+      ],
+      "source": "Lý thuyết KTLT.pdf"
+    },
+    {
+      "number": "5",
+      "title": "Lập trình hướng đối tượng (OOP)",
+      "pageRange": "tr. 92–111",
+      "questionCount": 18,
+      "topics": [
+        {
+          "name": "Constructor và self",
+          "questionCount": 3,
+          "questionIds": [
+            "CH5-002",
+            "CH5-014",
+            "CH5-015"
+          ]
+        },
+        {
+          "name": "Các kỹ thuật nâng cao",
+          "questionCount": 3,
+          "questionIds": [
+            "CH5-011",
+            "CH5-016",
+            "CH5-017"
+          ]
+        },
+        {
+          "name": "Class và Object",
+          "questionCount": 2,
+          "questionIds": [
+            "CH5-001",
+            "CH5-013"
+          ]
+        },
+        {
+          "name": "Special methods",
+          "questionCount": 2,
+          "questionIds": [
+            "CH5-010",
+            "CH5-018"
+          ]
+        },
+        {
+          "name": "Instance và class attributes",
+          "questionCount": 1,
+          "questionIds": [
+            "CH5-003"
+          ]
+        },
+        {
+          "name": "Encapsulation",
+          "questionCount": 1,
+          "questionIds": [
+            "CH5-004"
+          ]
+        },
+        {
+          "name": "Inheritance",
+          "questionCount": 1,
+          "questionIds": [
+            "CH5-005"
+          ]
+        },
+        {
+          "name": "Method overriding",
+          "questionCount": 1,
+          "questionIds": [
+            "CH5-006"
+          ]
+        },
+        {
+          "name": "Polymorphism",
+          "questionCount": 1,
+          "questionIds": [
+            "CH5-007"
+          ]
+        },
+        {
+          "name": "Composition",
+          "questionCount": 1,
+          "questionIds": [
+            "CH5-008"
+          ]
+        },
+        {
+          "name": "Class method và static method",
+          "questionCount": 1,
+          "questionIds": [
+            "CH5-009"
+          ]
+        },
+        {
+          "name": "Quan hệ giữa các đối tượng",
+          "questionCount": 1,
+          "questionIds": [
+            "CH5-012"
+          ]
+        }
+      ],
+      "source": "Lý thuyết KTLT.pdf"
+    },
+    {
+      "number": "6",
+      "title": "Tính toán số với NumPy",
+      "pageRange": "tr. 115–137",
+      "questionCount": 14,
+      "topics": [
+        {
+          "name": "Khởi tạo mảng",
+          "questionCount": 2,
+          "questionIds": [
+            "CH6-002",
+            "CH6-011"
+          ]
+        },
+        {
+          "name": "Shape, ndim và dtype",
+          "questionCount": 2,
+          "questionIds": [
+            "CH6-003",
+            "CH6-012"
+          ]
+        },
+        {
+          "name": "Thao tác với mảng",
+          "questionCount": 2,
+          "questionIds": [
+            "CH6-004",
+            "CH6-013"
+          ]
+        },
+        {
+          "name": "Tính toán số",
+          "questionCount": 2,
+          "questionIds": [
+            "CH6-008",
+            "CH6-014"
+          ]
+        },
+        {
+          "name": "NumPy và ndarray",
+          "questionCount": 1,
+          "questionIds": [
+            "CH6-001"
+          ]
+        },
+        {
+          "name": "Reshape và transpose",
+          "questionCount": 1,
+          "questionIds": [
+            "CH6-005"
+          ]
+        },
+        {
+          "name": "Ghép và tách mảng",
+          "questionCount": 1,
+          "questionIds": [
+            "CH6-006"
+          ]
+        },
+        {
+          "name": "Broadcasting",
+          "questionCount": 1,
+          "questionIds": [
+            "CH6-007"
+          ]
+        },
+        {
+          "name": "Đại số tuyến tính",
+          "questionCount": 1,
+          "questionIds": [
+            "CH6-009"
+          ]
+        },
+        {
+          "name": "Vectorization",
+          "questionCount": 1,
+          "questionIds": [
+            "CH6-010"
+          ]
+        }
+      ],
+      "source": "Lý thuyết KTLT.pdf"
+    },
+    {
+      "number": "7",
+      "title": "Tính toán khoa học với SciPy",
+      "pageRange": "tr. 140–157",
+      "questionCount": 10,
+      "topics": [
+        {
+          "name": "Tổng quan SciPy",
+          "questionCount": 2,
+          "questionIds": [
+            "CH7-001",
+            "CH7-010"
+          ]
+        },
+        {
+          "name": "Tích phân số",
+          "questionCount": 2,
+          "questionIds": [
+            "CH7-004",
+            "CH7-009"
+          ]
+        },
+        {
+          "name": "Giải phương trình",
+          "questionCount": 1,
+          "questionIds": [
+            "CH7-002"
+          ]
+        },
+        {
+          "name": "Nội suy dữ liệu",
+          "questionCount": 1,
+          "questionIds": [
+            "CH7-003"
+          ]
+        },
+        {
+          "name": "Giải phương trình vi phân",
+          "questionCount": 1,
+          "questionIds": [
+            "CH7-005"
+          ]
+        },
+        {
+          "name": "Tối ưu hóa",
+          "questionCount": 1,
+          "questionIds": [
+            "CH7-006"
+          ]
+        },
+        {
+          "name": "Ứng dụng cơ học kỹ thuật",
+          "questionCount": 1,
+          "questionIds": [
+            "CH7-007"
+          ]
+        },
+        {
+          "name": "Giải phương trình phi tuyến",
+          "questionCount": 1,
+          "questionIds": [
+            "CH7-008"
+          ]
+        }
+      ],
+      "source": "Lý thuyết KTLT.pdf"
+    },
+    {
+      "number": "8",
+      "title": "Trực quan hóa dữ liệu với Matplotlib",
+      "pageRange": "tr. 159–175",
+      "questionCount": 10,
+      "topics": [
+        {
+          "name": "Giới thiệu Matplotlib",
+          "questionCount": 1,
+          "questionIds": [
+            "CH8-001"
+          ]
+        },
+        {
+          "name": "Pyplot",
+          "questionCount": 1,
+          "questionIds": [
+            "CH8-002"
+          ]
+        },
+        {
+          "name": "Biểu diễn dữ liệu",
+          "questionCount": 1,
+          "questionIds": [
+            "CH8-003"
+          ]
+        },
+        {
+          "name": "Tùy chỉnh đồ thị",
+          "questionCount": 1,
+          "questionIds": [
+            "CH8-004"
+          ]
+        },
+        {
+          "name": "Subplots",
+          "questionCount": 1,
+          "questionIds": [
+            "CH8-005"
+          ]
+        },
+        {
+          "name": "Định dạng đồ thị",
+          "questionCount": 1,
+          "questionIds": [
+            "CH8-006"
+          ]
+        },
+        {
+          "name": "Đồ thị chuyển vị",
+          "questionCount": 1,
+          "questionIds": [
+            "CH8-007"
+          ]
+        },
+        {
+          "name": "Mô phỏng chuyển động",
+          "questionCount": 1,
+          "questionIds": [
+            "CH8-008"
+          ]
+        },
+        {
+          "name": "Biểu diễn dữ liệu nhiều đại lượng",
+          "questionCount": 1,
+          "questionIds": [
+            "CH8-009"
+          ]
+        },
+        {
+          "name": "Trực quan hóa dữ liệu kỹ thuật",
+          "questionCount": 1,
+          "questionIds": [
+            "CH8-010"
+          ]
+        }
+      ],
+      "source": "Lý thuyết KTLT.pdf"
+    },
+    {
+      "number": "9",
+      "title": "GUI, File I/O và ứng dụng kỹ thuật",
+      "pageRange": "tr. 177–198",
+      "questionCount": 12,
+      "topics": [
+        {
+          "name": "Đọc và ghi tệp",
+          "questionCount": 2,
+          "questionIds": [
+            "CH9-001",
+            "CH9-002"
+          ]
+        },
+        {
+          "name": "File CSV",
+          "questionCount": 1,
+          "questionIds": [
+            "CH9-003"
+          ]
+        },
+        {
+          "name": "File Excel",
+          "questionCount": 1,
+          "questionIds": [
+            "CH9-004"
+          ]
+        },
+        {
+          "name": "Tkinter",
+          "questionCount": 1,
+          "questionIds": [
+            "CH9-005"
+          ]
+        },
+        {
+          "name": "Layout: pack, grid, place",
+          "questionCount": 1,
+          "questionIds": [
+            "CH9-006"
+          ]
+        },
+        {
+          "name": "Event handling",
+          "questionCount": 1,
+          "questionIds": [
+            "CH9-007"
+          ]
+        },
+        {
+          "name": "Tổ chức ứng dụng kỹ thuật",
+          "questionCount": 1,
+          "questionIds": [
+            "CH9-008"
+          ]
+        },
+        {
+          "name": "File TXT",
+          "questionCount": 1,
+          "questionIds": [
+            "CH9-009"
+          ]
+        },
+        {
+          "name": "Xử lý dữ liệu đầu vào",
+          "questionCount": 1,
+          "questionIds": [
+            "CH9-010"
+          ]
+        },
+        {
+          "name": "Xuất kết quả tính toán",
+          "questionCount": 1,
+          "questionIds": [
+            "CH9-011"
+          ]
+        },
+        {
+          "name": "Ví dụ ứng dụng",
+          "questionCount": 1,
+          "questionIds": [
+            "CH9-012"
+          ]
+        }
+      ],
+      "source": "Lý thuyết KTLT.pdf"
+    }
+  ]
+}
