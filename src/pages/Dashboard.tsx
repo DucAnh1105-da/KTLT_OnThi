@@ -3,7 +3,7 @@ import { Link } from "react-router-dom"
 import type { Attempt, WrongEntry } from "../types"
 import { getAllAttempts, getAllWrong } from "../lib/db"
 import { computeDashboard, progressByChapter, recommendation, weakTopics, formatDate } from "../lib/stats"
-import { chapterTitle } from "../data/course"
+import { chapterTitle, COURSE } from "../data/course"
 import { Card, CardTitle, Badge, ProgressBar, EmptyState } from "../components/ui"
 
 export default function Dashboard() {
@@ -57,7 +57,7 @@ export default function Dashboard() {
       </section>
 
       <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        <Stat label="Câu hỏi trong ngân hàng" value="133" hint="9 chương" />
+        <Stat label="Câu hỏi trong ngân hàng" value={String(COURSE.totalQuestions)} hint="9 chương" />
         <Stat label="Lượt thi/luyện" value={String(stats.totalAttempts)} hint={`${stats.finishedAttempts} lần đã hoàn thành`} />
         <Stat
           label="Điểm gần nhất"
@@ -185,4 +185,4 @@ function Stat({ label, value, hint }: { label: string; value: string; hint: stri
 
 const COURSE_BADGE = "KTLT-CK"
 const COURSE_DESCRIPTION =
-  "Ngân hàng 133 câu hỏi được trích từ tài liệu Kỹ thuật lập trình cơ kỹ thuật, gồm luyện tập theo chương, thi thử có thời gian, ngân hàng câu sai và thống kê tự động."
+  "Ngân hàng 167 câu hỏi được trích từ tài liệu Kỹ thuật lập trình cơ kỹ thuật, gồm luyện tập theo chương, thi thử có thời gian, ngân hàng câu sai và thống kê tự động."

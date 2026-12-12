@@ -3028,5 +3028,617 @@
   },
   "source": "Lý thuyết KTLT.pdf — tr. 190–194, Kiểm tra và xử lý lỗi, Ví dụ ứng dụng",
   "points": 1
+ },
+ {
+  "id": "LT-032",
+  "chapter": "1",
+  "topic": "Cấu tạo CPU",
+  "type": "mcq",
+  "cognitive": "nhận biết",
+  "question": "Chức năng nào của ALU trong CPU được mô tả đúng?",
+  "options": [
+   "Điều khiển và phối hợp hoạt động của các bộ phận trong máy tính",
+   "Thực hiện các phép toán số học và phép toán luận lý",
+   "Lưu trữ tạm thời dữ liệu, địa chỉ và thông tin cần thiết",
+   "Kết nối các bộ phận và trao đổi dữ liệu giữa chúng"
+  ],
+  "answer": 1,
+  "explanation": "ALU (Arithmetic Logic Unit) thực hiện phép toán số học và luận lý. CU điều khiển các bộ phận, thanh ghi lưu trữ tạm thời và bus dùng để kết nối/chuyển dữ liệu.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 3, mục 1.2.4 Sơ đồ khối và nguyên lý hoạt động",
+  "points": 1
+ },
+ {
+  "id": "LT-033",
+  "chapter": "1",
+  "topic": "Các hệ đếm",
+  "type": "mcq",
+  "cognitive": "vận dụng",
+  "question": "Giá trị thập phân của số 1AF₁₆ là bao nhiêu?",
+  "options": [
+   "256",
+   "431",
+   "435",
+   "1AF"
+  ],
+  "answer": 1,
+  "explanation": "1AF₁₆ = 1×16² + 10×16¹ + 15×16⁰ = 256 + 160 + 15 = 431. Phương án 256 chỉ là phần 1×16²; 1AF là dạng thập lục phân, không phải giá trị thập phân.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 4, mục 1.3.5 Hệ thập lục phân",
+  "points": 1
+ },
+ {
+  "id": "LT-034",
+  "chapter": "1",
+  "topic": "Phép toán luận lý",
+  "type": "mcq",
+  "cognitive": "nhận biết",
+  "question": "Phép XOR cho kết quả TRUE khi nào?",
+  "options": [
+   "Hai mệnh đề đều TRUE",
+   "Cả hai mệnh đề đều FALSE",
+   "Hai mệnh đề có giá trị khác nhau",
+   "Ít nhất một mệnh đề TRUE"
+  ],
+  "answer": 2,
+  "explanation": "XOR (HOẶC loại trừ) chỉ TRUE khi hai đầu vào có giá trị khác nhau; nếu cả hai TRUE hoặc cả hai FALSE thì kết quả FALSE. Phương án “ít nhất một TRUE” mô tả OR.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 5, Bảng 1.5 Bảng chân trị của phép XOR",
+  "points": 1
+ },
+ {
+  "id": "LT-035",
+  "chapter": "1",
+  "topic": "Ngôn ngữ lập trình",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Phát biểu nào đúng về khác biệt giữa trình biên dịch và trình thông dịch?",
+  "options": [
+   "Trình biên dịch dịch toàn bộ chương trình sang mã máy hoặc mã trung gian trước khi thực thi; trình thông dịch thực hiện từng câu lệnh khi chạy",
+   "Trình biên dịch thực hiện từng câu lệnh ngay khi gặp; trình thông dịch dịch toàn bộ trước khi thực thi",
+   "Cả hai đều chỉ thực hiện từng câu lệnh và không tạo ra mã máy hoặc mã trung gian",
+   "Trình thông dịch chỉ dùng cho ngôn ngữ máy, còn trình biên dịch chỉ dùng cho ngôn ngữ cấp cao"
+  ],
+  "answer": 0,
+  "explanation": "Biên dịch chuyển chương trình sang mã máy/trung gian trước khi chạy; thông dịch phân tích và thực hiện các câu lệnh trong lúc thực thi. Cả hai đều có thể dùng cho ngôn ngữ cấp cao, nên phương án cuối sai.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 5–6, mục 1.5.2 Các cấp độ ngôn ngữ lập trình và 1.5.4 Quá trình chuyển đổi chương trình thành mã máy",
+  "points": 1
+ },
+ {
+  "id": "CODE-064",
+  "chapter": "2",
+  "topic": "Toán tử số học",
+  "type": "mcq",
+  "cognitive": "vận dụng",
+  "question": "Trong Python, giá trị của -7 // 2 và int(-7.2) lần lượt là?",
+  "options": [
+   "-3 và -7",
+   "-4 và -7",
+   "-3 và -8",
+   "-4 và -8"
+  ],
+  "answer": 1,
+  "explanation": "// là chia lấy phần nguyên theo hướng floor (làm tròn xuống), nên -7 // 2 = -4. int() cắt phần thập phân về hướng 0, nên int(-7.2) = -7 (không phải làm tròn).",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 8–9, mục 2.1.5 Chuyển đổi kiểu dữ liệu và 2.2.1 Toán tử số học",
+  "points": 1
+ },
+ {
+  "id": "CODE-065",
+  "chapter": "2",
+  "topic": "Toán tử logic",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Với x = 0, biểu thức `x != 0 and 10 / x > 2` trong Python sẽ diễn ra gì?",
+  "options": [
+   "Phát sinh ZeroDivisionError vì cả hai vế đều được đánh giá",
+   "Trả về True vì 10 / 0 được xử lý thành 0",
+   "Không lỗi: vế trái False nên vế phải không được đánh giá, biểu thức là False",
+   "Trả về None vì toán tử and không trả về giá trị logic"
+  ],
+  "answer": 2,
+  "explanation": "Python dùng đánh giá ngắn mạch: với and, nếu vế trái False thì vế phải không được đánh giá. Do đó không chia cho 0 và kết quả là False.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 9, mục 2.2.3 Toán tử logic (đánh giá ngắn mạch)",
+  "points": 1
+ },
+ {
+  "id": "LT-036",
+  "chapter": "3",
+  "topic": "Lưu đồ thuật toán",
+  "type": "mcq",
+  "cognitive": "nhận biết",
+  "question": "Trong lưu đồ thuật toán, ký hiệu hình thoi được dùng để?",
+  "options": [
+   "Bắt đầu hoặc kết thúc thuật toán",
+   "Biểu diễn thao tác xử lý/tính toán",
+   "Kiểm tra điều kiện và phân nhánh",
+   "Biểu diễn nhập/xuất dữ liệu"
+  ],
+  "answer": 2,
+  "explanation": "Hình thoi là ký hiệu điều kiện: kiểm tra một điều kiện rồi phân nhánh luồng. Elip là bắt đầu/kết thúc, chữ nhật là xử lý, hình bình hành là nhập/xuất.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 19, Bảng 3.2 Các ký hiệu cơ bản trong lưu đồ thuật toán",
+  "points": 1
+ },
+ {
+  "id": "LT-037",
+  "chapter": "2",
+  "topic": "Mutable và immutable",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Đặc điểm nào đúng khi so sánh tuple với list, dict và set?",
+  "options": [
+   "Tuple có thể thay đổi phần tử sau khi được tạo",
+   "Tuple là cấu trúc lưu cặp khóa–giá trị",
+   "Tuple là tập hợp các phần tử không trùng lặp",
+   "Tuple là kiểu bất biến, không thay đổi phần tử sau khi tạo; list/dict/set là kiểu khả biến"
+  ],
+  "answer": 3,
+  "explanation": "Tuple immutable: các phần tử không được thay đổi sau khi tạo. List, dict, set mutable: có thể thêm/xóa/sửa. Dict lưu cặp khóa–giá trị, set là tập hợp không trùng lặp, nên các phương án sai.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 13, Bảng 2.18 Phân loại kiểu dữ liệu theo khả năng thay đổi và mục 2.4.2 Mutable và immutable",
+  "points": 1
+ },
+ {
+  "id": "CODE-066",
+  "chapter": "2",
+  "topic": "Sao chép đối tượng",
+  "type": "mcq",
+  "cognitive": "vận dụng",
+  "question": "Với a = [[1, 2], [3, 4]], b = copy.copy(a), c = copy.deepcopy(a). Sau khi a[0][0] = 100, giá trị của b và c là?",
+  "options": [
+   "b = [[100, 2], [3, 4]], c = [[100, 2], [3, 4]]",
+   "b = [[1, 2], [3, 4]], c = [[1, 2], [3, 4]]",
+   "b = [[100, 2], [3, 4]], c = [[1, 2], [3, 4]]",
+   "b = [[1, 2], [3, 4]], c = [[100, 2], [3, 4]]"
+  ],
+  "answer": 2,
+  "explanation": "copy.copy tạo bản sao nông: đối tượng ngoài cùng mới nhưng các list con được chia sẻ, nên thay a[0][0] làm thay đổi b. deepcopy sao chép đệ quy các đối tượng con, nên c không đổi.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 13, mục 2.4.2 Tham chiếu và sao chép đối tượng (sao chép nông và sâu)",
+  "points": 1
+ },
+ {
+  "id": "CODE-067",
+  "chapter": "2",
+  "topic": "Toán tử thành viên",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Với student = {\"name\": \"An\", \"age\": 20}, kết quả của \"name\" in student và \"An\" in student là?",
+  "options": [
+   "False, False",
+   "True, False",
+   "True, True",
+   "False, True"
+  ],
+  "answer": 1,
+  "explanation": "Với dict, toán tử in mặc định kiểm tra sự tồn tại của khóa (key), không phải giá trị. \"name\" là khóa nên True; \"An\" là giá trị nên False.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 10, mục 2.2.4 Toán tử gán và toán tử thành viên",
+  "points": 1
+ },
+ {
+  "id": "LT-038",
+  "chapter": "4",
+  "topic": "Phạm vi biến",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Từ khóa nonlocal dùng để làm gì trong Python?",
+  "options": [
+   "Khai báo một biến toàn cục để hàm con có thể gán",
+   "Cho hàm lồng nhau truy cập và gán biến thuộc phạm vi hàm bao ngoài gần nhất",
+   "Giữ một biến tồn tại sau khi hàm kết thúc",
+   "Chuyển biến thành hằng số không được sửa"
+  ],
+  "answer": 1,
+  "explanation": "nonlocal dùng trong hàm lồng nhau để gán/truy cập biến thuộc phạm vi enclosing gần nhất, khác global (toàn cục) và static/lần cuối. Nó không tạo biến toàn cục hay biến hiệu.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 20, mục 4.2.1 Phạm vi biến (biến trong hàm lồng nhau)",
+  "points": 1
+ },
+ {
+  "id": "LT-039",
+  "chapter": "4",
+  "topic": "Positional và keyword arguments",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Phát biểu nào đúng về cách truyền đối số trong Python?",
+  "options": [
+   "Keyword argument có thể đứng trước positional argument",
+   "Positional argument phải đứng trước keyword argument; không được truyền cùng một tham số hai lần",
+   "Có thể đảo tự do vị trí và tên tham số, không có giới hạn",
+   "Tất cả đối số phải truyền theo tên tham số"
+  ],
+  "answer": 1,
+  "explanation": "Python cho kết hợp positional và keyword, nhưng positional phải đứng trước keyword; truyền cùng tham số cả vị trí và tên sẽ gây lỗi. Không có quy tắc bắt buộc truyền tất cả theo tên.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 20, mục 4.1.5 Positional và keyword arguments",
+  "points": 1
+ },
+ {
+  "id": "LT-040",
+  "chapter": "5",
+  "topic": "Class method và static method",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Phân biệt @classmethod và @staticmethod nào đúng?",
+  "options": [
+   "classmethod nhận cls và thường thao tác trên thuộc tính class/tạo đối tượng thay thế; staticmethod không nhận tự động self hoặc cls, chỉ là hàm có liên quan đến class",
+   "classmethod nhận self, còn staticmethod nhận cls",
+   "Cả hai đều nhận self và thao tác trên dữ liệu của một đối tượng cụ thể",
+   "classmethod chỉ dùng cho __init__ và staticmethod chỉ dùng cho __str__"
+  ],
+  "answer": 0,
+  "explanation": "classmethod có tham số đầu tiên là cls, dùng cho trạng thái class/cách khởi tạo thay thế; staticmethod không tự truyền self/cls, phù hợp với hàm chức năng liên quan class nhưng không cần trạng thái.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 26, mục 5.3.1 Class method và static method",
+  "points": 1
+ },
+ {
+  "id": "LT-041",
+  "chapter": "5",
+  "topic": "Composition",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Quan hệ composition (has-a) trong OOP được mô tả đúng là?",
+  "options": [
+   "Lớp con là một dạng chuyên biệt của lớp cha (is-a)",
+   "Đối tượng chứa hoặc sử dụng các đối tượng khác (has-a), thường chịu trách nhiệm về tổ chức/vòng đời của chúng",
+   "Hai đối tượng tồn tại độc lập và chỉ tương tác với nhau",
+   "Đối tượng kế thừa toàn bộ phương thức của lớp cha"
+  ],
+  "answer": 1,
+  "explanation": "Composition là quan hệ has-a: một đối tượng chứa/sử dụng đối tượng thành phần. Inheritance là is-a; aggregation cũng là has-a nhưng thành phần có thể tồn tại độc lập, còn composition thường gắn chặt về vòng đời.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 25–27, mục 5.2.5 Composition và 5.3.4 Quan hệ giữa các đối tượng",
+  "points": 1
+ },
+ {
+  "id": "CODE-068",
+  "chapter": "5",
+  "topic": "Encapsulation / property",
+  "type": "mcq",
+  "cognitive": "vận dụng",
+  "question": "Mục đích chính của @property và @A.setter trong ví dụ kiểm soát diện tích mặt cắt ngang là?",
+  "options": [
+   "Tạo getter/setter có kiểm soát giá trị hợp lệ; gán giá trị <= 0 sẽ raise ValueError",
+   "Chỉ cho phép đọc thuộc tính và không cho phép gán",
+   "Tự động chuyển A thành thuộc tính private hoàn toàn không truy cập được",
+   "Kế thừa thuộc tính A từ lớp cha"
+  ],
+  "answer": 0,
+  "explanation": "@property tạo phương thức đọc như thuộc tính; @A.setter định nghĩa hành vi khi gán. Trong ví dụ, setter kiểm tra value <= 0 và ném ValueError, nên dữ liệu hợp lệ được kiểm soát.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 25, mục 5.2.1 Encapsulation (ví dụ kiểm soát diện tích mặt cắt ngang)",
+  "points": 1
+ },
+ {
+  "id": "LT-042",
+  "chapter": "6",
+  "topic": "Đại số tuyến tính",
+  "type": "mcq",
+  "cognitive": "vận dụng",
+  "question": "Với hệ phương trình Ax = b, cách nào được tài liệu khuyến nghị?",
+  "options": [
+   "Tính np.linalg.inv(A) rồi nhân với b, vì cách này luôn ổn định nhất",
+   "Dùng np.linalg.solve(A, b), hiệu quả và ổn định số tốt hơn; cần tránh ma trận suy biến",
+   "Dùng np.linalg.det(A) để trực tiếp lấy vector x",
+   "Dùng np.linalg.eig(A) để lấy vector ẩn x"
+  ],
+  "answer": 1,
+  "explanation": "np.linalg.solve(A, b) giải trực tiếp Ax = b và thường hiệu quả/ổn định hơn tính nghịch đảo rồi nhân. det dùng để xét tính khả nghịch, eig dùng cho trị riêng/vector riêng, không phải cách giải trực tiếp.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 34–35, mục 6.3.4 Đại số tuyến tính với numpy.linalg",
+  "points": 1
+ },
+ {
+  "id": "LT-043",
+  "chapter": "6",
+  "topic": "Broadcasting",
+  "type": "mcq",
+  "cognitive": "vận dụng",
+  "question": "Khi cộng mảng hình dạng (3, 1) với mảng (4,), hình dạng kết quả theo quy tắc broadcasting là?",
+  "options": [
+   "(3, 4)",
+   "(12,)",
+   "(3, 1)",
+   "Lỗi vì hai mảng không cùng kích thước"
+  ],
+  "answer": 0,
+  "explanation": "So sánh chiều từ phải sang trái: 1 và 4 tương thích vì một chiều bằng 1 (mở rộng); chiều 3 khớp với chiều còn thiếu. Kết quả (3, 4), như ví dụ a (3,1) + b (4,) trong tài liệu.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 32, mục 6.2.4 Broadcasting",
+  "points": 1
+ },
+ {
+  "id": "LT-044",
+  "chapter": "6",
+  "topic": "Slicing mảng",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Slicing một ndarray NumPy thường trả về gì?",
+  "options": [
+   "Một bản sao độc lập hoàn toàn của mảng gốc",
+   "Một view trỏ đến dữ liệu gốc; thay đổi qua view có thể làm thay đổi mảng ban đầu",
+   "Một danh sách Python chứa các phần tử được cắt",
+   "Một set các phần tử được cắt"
+  ],
+  "answer": 1,
+  "explanation": "Slicing NumPy thường trả về view (góc nhìn) đến dữ liệu gốc, không phải bản sao độc lập; muốn độc lập phải dùng copy().",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 31, Ghi chú phần Slicing trên mảng NumPy",
+  "points": 1
+ },
+ {
+  "id": "CODE-069",
+  "chapter": "6",
+  "topic": "Tính toán theo trục",
+  "type": "mcq",
+  "cognitive": "vận dụng",
+  "question": "Kết quả của np.sum(A, axis=0) với A = [[1, 2, 3], [4, 5, 6]] là?",
+  "options": [
+   "[6, 15]",
+   "[5, 7, 9]",
+   "[1, 2, 3, 4, 5, 6]",
+   "[3, 3, 3]"
+  ],
+  "answer": 1,
+  "explanation": "axis=0 thực hiện phép tính theo chiều hàng, thu được kết quả cho từng cột: 1+4=5, 2+5=7, 3+6=9. axis=1 sẽ cho [6, 15].",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 33–34, mục 6.3.3 Các hàm thống kê (tính toán theo trục axis)",
+  "points": 1
+ },
+ {
+  "id": "CODE-070",
+  "chapter": "6",
+  "topic": "Hàm điều kiện where()",
+  "type": "mcq",
+  "cognitive": "vận dụng",
+  "question": "Với sigma = [80, 120, 180, 200, 100], np.where(sigma > 150, \"Vuot nguong\", \"Dat\") trả về?",
+  "options": [
+   "[\"Dat\", \"Dat\", \"Vuot nguong\", \"Vuot nguong\", \"Dat\"]",
+   "[\"Vuot nguong\", \"Vuot nguong\", \"Dat\", \"Dat\", \"Vuot nguong\"]",
+   "[False, False, True, True, False]",
+   "Lỗi vì np.where chỉ nhận giá trị số"
+  ],
+  "answer": 0,
+  "explanation": "np.where chọn giá trị theo điều kiện từng phần tử: các phần tử > 150 (180, 200) nhận \"Vuot nguong\", các phần tử còn lại nhận \"Dat\". Mảng boolean [F, F, T, T, F] là điều kiện, không phải kết quả chuỗi.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 33, mục 6.3.2 Vectorization (hàm điều kiện where())",
+  "points": 1
+ },
+ {
+  "id": "CODE-071",
+  "chapter": "6",
+  "topic": "Reshape",
+  "type": "mcq",
+  "cognitive": "vận dụng",
+  "question": "Với A = np.arange(12), gọi A.reshape(3, -1). Hình dạng kết quả là?",
+  "options": [
+   "(3, 3)",
+   "(3, 4)",
+   "(4, 3)",
+   "(12, 1)"
+  ],
+  "answer": 1,
+  "explanation": "reshape(3, -1) để NumPy tự suy luận chiều còn lại: 12 phần tử / 3 hàng = 4 cột, nên shape là (3, 4). Tổng số phần tử trước và sau phải bằng nhau.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 31, mục 6.2.2 Reshape và transpose (giá trị -1)",
+  "points": 1
+ },
+ {
+  "id": "LT-045",
+  "chapter": "7",
+  "topic": "Giải ODE bằng solve_ivp",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Hàm solve_ivp trong scipy.integrate được dùng để?",
+  "options": [
+   "Giải phương trình phi tuyến một biến",
+   "Giải bài toán giá trị ban đầu của hệ phương trình vi phân",
+   "Tính tích phân xác định",
+   "Tối ưu hóa hàm nhiều biến"
+  ],
+  "answer": 1,
+  "explanation": "solve_ivp giải bài toán giá trị ban đầu (IVP) cho hệ ODE, với fun, t_span, y0 và các phương pháp như RK45. root_scalar/root cho phương trình, quad cho tích phân, minimize cho tối ưu.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 38, mục 7.5.2 Phương pháp số (giải ODE bằng solve_ivp)",
+  "points": 1
+ },
+ {
+  "id": "LT-046",
+  "chapter": "7",
+  "topic": "Tích phân số",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Hàm quad trong scipy.integrate được dùng để?",
+  "options": [
+   "Tính tích phân xác định bằng phương pháp cầu phương số, trả về giá trị xấp xỉ và ước lượng sai số",
+   "Giải hệ phương trình vi phân giá trị ban đầu",
+   "Tìm cực tiểu của hàm một biến",
+   "Tính đạo hàm bậc hai của spline"
+  ],
+  "answer": 0,
+  "explanation": "quad tính tích phân xác định bằng cầu phương số, trả về (result, error). solve_ivp cho ODE, minimize_scalar/minimize cho tối ưu, CubicSpline.derivative cho đạo hàm spline.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 37, mục 7.4.2 scipy.integrate.quad",
+  "points": 1
+ },
+ {
+  "id": "LT-047",
+  "chapter": "7",
+  "topic": "Nội suy spline",
+  "type": "mcq",
+  "cognitive": "vận dụng",
+  "question": "Với cs = CubicSpline(t, y), cách lấy đạo hàm bậc hai tại x_new là?",
+  "options": [
+   "cs.derivative(2)(x_new)",
+   "cs.derivative()(x_new, 2)",
+   "cs.derivative(2, x_new)",
+   "cs.second_derivative(x_new)"
+  ],
+  "answer": 0,
+  "explanation": "CubicSpline.derivative(n) trả về hàm đạo hàm bậc n; muốn đạo hàm bậc hai thì dùng cs.derivative(2)(x_new). Phiên bản không có tham số là đạo hàm bậc một.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 37, mục 7.3.3 interp1d và CubicSpline (tính đạo hàm của spline)",
+  "points": 1
+ },
+ {
+  "id": "LT-048",
+  "chapter": "7",
+  "topic": "Tối ưu hóa có ràng buộc",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Thuật toán nào trong scipy.optimize hỗ trợ ràng buộc đẳng thức và bất đẳng thức?",
+  "options": [
+   "BFGS",
+   "Nelder-Mead",
+   "SLSQP",
+   "CG"
+  ],
+  "answer": 2,
+  "explanation": "Theo Bảng 7.4, SLSQP hỗ trợ ràng buộc đẳng thức và bất đẳng thức. BFGS/CG phù hợp bài toán không ràng buộc (qua quasi-Newton/gradient), Nelder-Mead là phương pháp không cần đạo hàm.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 39, mục 7.6.2 minimize và Bảng 7.4 Một số phương pháp tối ưu",
+  "points": 1
+ },
+ {
+  "id": "LT-049",
+  "chapter": "7",
+  "topic": "Chuyển ODE cấp hai sang hệ cấp một",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Để giải phương trình dao động m·x'' + c·x' + k·x = 0 bằng solve_ivp, cần thực hiện nào?",
+  "options": [
+   "Đặt y1 = x, y2 = x' và giải hệ cấp một y1' = y2, y2' = (-c·y2 - k·y1)/m",
+   "Đưa trực tiếp phương trình cấp hai vào fun của solve_ivp mà không cần biến phụ",
+   "Chỉ cần cung cấp x(0), không cần x'(0)",
+   "Dùng quad để giải phương trình vi phân"
+  ],
+  "answer": 0,
+  "explanation": "Phương trình cấp hai phải chuyển thành hệ cấp một bằng biến trạng thái y1=x, y2=x'. solve_ivp cần vector điều kiện ban đầu gồm cả vị trí và vận tốc; quad không dùng để giải ODE.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 38, mục 7.5.1 ODE và điều kiện đầu (chuyển về hệ cấp một)",
+  "points": 1
+ },
+ {
+  "id": "LT-050",
+  "chapter": "8",
+  "topic": "Figure và Axes",
+  "type": "mcq",
+  "cognitive": "nhận biết",
+  "question": "Phân biệt Figure và Axes trong Matplotlib nào đúng?",
+  "options": [
+   "Figure là đối tượng toàn bộ cửa sổ/trang chứa hình, có thể gồm nhiều vùng vẽ; Axes là vùng tọa độ dùng để biểu diễn dữ liệu",
+   "Figure là vùng tọa độ; Axes là đối tượng toàn bộ cửa sổ",
+   "Figure và Axes là hai tên thay thế cho cùng một đối tượng",
+   "Figure là trục tung; Axes là trục hoành"
+  ],
+  "answer": 0,
+  "explanation": "Figure là khung/chứa toàn bộ hình, có thể chứa nhiều Axes; Axes là vùng tọa độ vẽ dữ liệu, có nhãn trục, tiêu đề, chú thích và lưới. plt.subplots() trả về fig và ax.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 40, mục 8.1.2 Figure và Axes",
+  "points": 1
+ },
+ {
+  "id": "LT-051",
+  "chapter": "8",
+  "topic": "Trục tung thứ hai",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Cách tạo trục tung thứ hai bên phải để vẽ hai đại lượng khác đơn vị là gì?",
+  "options": [
+   "ax2 = ax1.twinx()",
+   "ax2 = ax1.twiny()",
+   "plt.twinx(ax1)",
+   "ax1.double_x()"
+  ],
+  "answer": 0,
+  "explanation": "ax1.twinx() tạo trục tung thứ hai chia sẻ trục hoành, đặt ở bên phải; twiny tạo trục hoành thứ hai chia sẻ trục tung. Các phương án còn lại không phải API chuẩn.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 43, mục 8.4.3 Biểu diễn dữ liệu nhiều đại lượng (tạo trục tung thứ hai)",
+  "points": 1
+ },
+ {
+  "id": "LT-052",
+  "chapter": "8",
+  "topic": "Định dạng xuất đồ thị",
+  "type": "mcq",
+  "cognitive": "nhận biết",
+  "question": "Định dạng xuất nào là đồ họa vector, phù hợp khi in ấn kỹ thuật và phóng to?",
+  "options": [
+   "PNG",
+   "PDF (hoặc SVG)",
+   "GIF",
+   "MP4"
+  ],
+  "answer": 1,
+  "explanation": "PDF và SVG là định dạng vector, giữ đường nét khi phóng to/in ấn. PNG là raster, GIF/MP4 phù hợp ảnh/hoạt ảnh, không phải vector chính cho đồ thị kỹ thuật.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 43–44, Bảng 8.4 So sánh định dạng xuất kết quả và mục 8.3.4 Lưu đồ thị",
+  "points": 1
+ },
+ {
+  "id": "LT-053",
+  "chapter": "8",
+  "topic": "FuncAnimation và blit",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Khi dùng blit=True trong FuncAnimation, hàm update cần làm gì?",
+  "options": [
+   "Trả về None",
+   "Trả về danh sách/dãy các artist được cập nhật",
+   "Trả về đối tượng Figure",
+   "Xóa toàn bộ Axes"
+  ],
+  "answer": 1,
+  "explanation": "Với blit=True, hàm update cần trả về các artist (đối tượng đồ họa) được thay đổi để Matplotlib chỉ vẽ lại các phần đó; không trả về artist có thể gây lỗi/hiển thị sai.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 44, mục 8.5.2 FuncAnimation và Ghi chú về blit=True",
+  "points": 1
+ },
+ {
+  "id": "LT-054",
+  "chapter": "9",
+  "topic": "Chế độ mở tệp",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Khi mở tệp đã tồn tại bằng mode=\"w\", hành vi nào đúng?",
+  "options": [
+   "Báo lỗi và không thay đổi nội dung",
+   "Ghi bổ sung vào cuối tệp",
+   "Xóa nội dung cũ và ghi đè bằng nội dung mới",
+   "Tạo tệp mới với hậu tố số tự động"
+  ],
+  "answer": 2,
+  "explanation": "Chế độ \"w\" ghi tệp: nếu tệp đã tồn tại, nội dung cũ bị xóa/trước khi ghi và tệp được ghi đè. \"a\" là bổ sung, \"x\" tạo mới và báo lỗi nếu đã tồn tại.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 45, Bảng 9.1 Các chế độ mở tệp và Ghi chú về chế độ 'w'",
+  "points": 1
+ },
+ {
+  "id": "LT-055",
+  "chapter": "9",
+  "topic": "Trình quản lý ngữ cảnh",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Lợi ích chính của cấu trúc with open(...) khi thao tác tệp là?",
+  "options": [
+   "Tự động tạo tệp nếu chưa có",
+   "Tự động đóng tệp sau khi khối kết thúc, kể cả khi có ngoại lệ",
+   "Mở tệp ở chế độ nhị phân",
+   "Tự động đọc toàn bộ nội dung tệp"
+  ],
+  "answer": 1,
+  "explanation": "with open(...) dùng trình quản lý ngữ cảnh để tự đóng tệp khi khối kết thúc, kể cả khi xảy ra ngoại lệ, giảm nguy cơ rò rỉ tài nguyên. Nó không tự tạo chế độ/mở tệp hay đọc nội dung.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 45, mục 9.1.1 Đọc và ghi tệp (nên sử dụng with open())",
+  "points": 1
+ },
+ {
+  "id": "LT-056",
+  "chapter": "9",
+  "topic": "Layout: pack, grid, place",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Nguyên tắc nào đúng khi dùng pack() và grid() để bố trí widget trong cùng một container?",
+  "options": [
+   "Không nên dùng đồng thời; có thể dùng các phương thức khác nhau trong những Frame riêng biệt",
+   "Có thể dùng đồng thời, grid sẽ ưu tiên toàn bộ widget",
+   "Phải dùng đồng thời để vừa căn theo dòng vừa căn theo cột",
+   "Chỉ được dùng pack(), không dùng grid() trong Tkinter"
+  ],
+  "answer": 0,
+  "explanation": "Tkinter cảnh báo không nên dùng pack() và grid() cho cùng một container; dùng lẫn lộn có thể gây lỗi layout. Có thể dùng pack/grid khác nhau trong các Frame/container riêng.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 47, Ghi chú mục 9.2.3 Layout: pack, grid, place",
+  "points": 1
+ },
+ {
+  "id": "LT-057",
+  "chapter": "9",
+  "topic": "Event handling",
+  "type": "mcq",
+  "cognitive": "thông hiểu",
+  "question": "Phương thức bind() trong Tkinter dùng để?",
+  "options": [
+   "Đặt chức năng cho nút khi người dùng nhấn",
+   "Liên kết một sự kiện cụ thể (ví dụ <Return>) với hàm xử lý",
+   "Định vị widget bằng tọa độ",
+   "Đặt kích thước cửa sổ"
+  ],
+  "answer": 1,
+  "explanation": "bind() liên kết một sự kiện (chuột, phím, cấu hình...) với hàm xử lý. Thuộc tính command của Button đặt hàm khi nút được nhấn; place/place và geometry/resize là khác.",
+  "source": "Lý thuyết KTLT (1).pdf — tr. 47, mục 9.2.4 Event handling (phương thức bind())",
+  "points": 1
  }
 ]

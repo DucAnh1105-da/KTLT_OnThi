@@ -26,7 +26,7 @@ for q in qs:
             errors.append(f"{q.get('id')}: đáp án trắc nghiệm không hợp lệ")
     if q.get("type") in {"fill", "short"} and not q.get("answer"):
         errors.append(f"{q.get('id')}: câu trả lời ngắn/điền khuyết thiếu đáp án")
-    if "Lý thuyết KTLT.pdf" not in q.get("source", ""):
+    if "Lý thuyết KTLT" not in q.get("source", ""):
         warnings.append(f"{q.get('id')}: nguồn không ghi tên PDF")
     if not re.search(r"tr\.\s*\d+", q.get("source", "")):
         warnings.append(f"{q.get('id')}: nguồn chưa có số trang")

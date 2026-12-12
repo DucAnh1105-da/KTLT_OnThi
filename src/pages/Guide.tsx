@@ -1,4 +1,5 @@
 import { Card, CardTitle, Button } from "../components/ui"
+import { COURSE } from "../data/course"
 import { clearAllData } from "../lib/db"
 
 export default function Guide() {
@@ -6,7 +7,7 @@ export default function Guide() {
     <div className="space-y-4">
       <div>
         <h1 className="text-2xl font-black text-ink-900">Hướng dẫn sử dụng</h1>
-        <p className="mt-1 text-sm text-ink-500">Hệ thống ôn thi Kỹ thuật lập trình cơ kỹ thuật — phiên bản 1.0.0</p>
+        <p className="mt-1 text-sm text-ink-500">Hệ thống ôn thi Kỹ thuật lập trình cơ kỹ thuật — phiên bản {COURSE.version}</p>
       </div>
 
       <div className="grid gap-4 lg:grid-cols-2">

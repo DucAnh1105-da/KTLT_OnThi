@@ -16,7 +16,7 @@ Lệnh:
 npm test
 ```
 
-Kết quả: **11 test, 2 file, tất cả PASS**.
+Kết quả: **13 test, 3 file, tất cả PASS**.
 
 Các nhóm test:
 
@@ -27,12 +27,13 @@ Các nhóm test:
 - Tạo lượt luyện câu sai
 - Nộp bài: tính điểm, đúng/sai/trống, tính lại câu điền khuyết
 - Thống kê: dashboard, tiến độ chương, gợi ý chương có nhiều câu sai
+- Ngân hàng AS2003: 167 câu, 34 câu mới (`LT-032`–`LT-057`, `CODE-064`–`CODE-071`), 161 trắc nghiệm, 6 điền khuyết; mọi câu có nguồn trang PDF
 
 ## 3. Kiểm thử giao diện
 
 | Kịch bản | Kết quả |
 |---|---|
-| Mở trang tổng quan | Hiển thị 133 câu, 9 chương, lượt thi và điểm gần nhất |
+| Mở trang tổng quan | Hiển thị 167 câu, 9 chương, lượt thi và điểm gần nhất |
 | Mở Luyện tập, chọn 3 câu | Vào `/practice/:id`, hiển thị “Câu 1/3” |
 | Trả lời trắc nghiệm, điền khuyết | Có phản hồi đúng/sai và giải thích ngay; tự sang câu tiếp |
 | Hoàn thành 10 câu luyện tập | Kết quả 4/10 (40%), 4 đúng/6 sai/0 trống, xem lại từng câu |
