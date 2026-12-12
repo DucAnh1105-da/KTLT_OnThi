@@ -13,8 +13,8 @@ Kết quả: **PASS** — `tsc -b && vite build` thành công, không warning.
 Các file tạo ra (build thường):
 
 - `dist/index.html`
-- `dist/assets/index-I_cjbzAE.js` — 448.31 kB (gzip 128.35 kB)
-- `dist/assets/index-Cyb6qmh2.css` — 37.62 kB (gzip 6.72 kB)
+- `dist/assets/index-Cr7PPYl3.js` — 448.34 kB (gzip 128.38 kB)
+- `dist/assets/index-D5Ih8eii.css` — 38.17 kB (gzip 6.79 kB)
 
 ## 2. Kiểm thử tự động
 
@@ -37,8 +37,8 @@ Script chạy `tsc -b`, Vite với `base=/KTLT_OnThi/`, xuất ra `docs/`, rồi
 Kết quả:
 
 - `docs/index.html` — 550 bytes
-- `docs/assets/index-B8y_TChR.js` — 448.35 kB (gzip 128.39 kB)
-- `docs/assets/index-Cyb6qmh2.css` — 37.62 kB (gzip 6.72 kB)
+- `docs/assets/index-CjdvVGHr.js` — 448.35 kB (gzip 128.39 kB)
+- `docs/assets/index-D5Ih8eii.css` — 38.17 kB (gzip 6.79 kB)
 - `docs/404.html` — bản sao ứng dụng cho deep link
 - `docs/.nojekyll` — bật GitHub Pages không qua Jekyll
 
@@ -54,7 +54,7 @@ Kết quả:
 | Kiểm tra | Kết quả |
 |---|---|
 | `GET /` | 200, title đúng, dashboard hiển thị 133 câu |
-| `GET /assets/index-B8y_TChR.js` | 200 |
+| `GET /assets/index-CjdvVGHr.js` | 200 |
 | `GET /stats` | Trang con load ứng dụng và hiển thị “Thống kê kết quả”; HTTP trả về 404 vì GitHub Pages dùng `404.html` cho SPA (nội dung vẫn hoạt động) |
 | Mở `/stats` trong trình duyệt | Hiển thị trạng thái trống hợp lệ và đề gợi ý Chương 1 · 2 câu |
 
