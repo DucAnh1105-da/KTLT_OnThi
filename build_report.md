@@ -38,7 +38,7 @@ Script chạy `tsc -b`, Vite với `base=/KTLT_OnThi/`, xuất ra `docs/`, rồi
 Kết quả:
 
 - `docs/index.html` — 550 bytes
-- `docs/assets/index-CjdvVGHr.js` — 448.35 kB (gzip 128.39 kB)
+- `docs/assets/index-Djn_F-fa.js` — 475.20 kB (gzip 135.29 kB)
 - `docs/assets/index-D5Ih8eii.css` — 38.17 kB (gzip 6.79 kB)
 - `docs/404.html` — bản sao ứng dụng cho deep link
 - `docs/.nojekyll` — bật GitHub Pages không qua Jekyll
@@ -55,9 +55,9 @@ Kết quả:
 | Kiểm tra | Kết quả |
 |---|---|
 | `GET /` | 200, title đúng, dashboard hiển thị 167 câu (bản 1.1.0) |
-| `GET /assets/index-CjdvVGHr.js` | 200 |
+| `GET /assets/index-Djn_F-fa.js` | 200 |
 | `GET /stats` | Trang con load ứng dụng và hiển thị “Thống kê kết quả”; HTTP trả về 404 vì GitHub Pages dùng `404.html` cho SPA (nội dung vẫn hoạt động) |
-| Mở `/stats` trong trình duyệt | Hiển thị trạng thái trống hợp lệ và đề gợi ý Chương 1 · 2 câu |
+| Mở `/bank` trong trình duyệt | Hiển thị “Tất cả 167 câu”, bộ lọc 167 câu và câu `LT-032` (ALU) |
 
 ## 6. Ghi chú
 

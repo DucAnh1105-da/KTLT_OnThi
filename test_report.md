@@ -74,7 +74,7 @@ Kiểm tra di động:
 
 4. **Có thể tạo đề 0 câu khi chọn Đúng/Sai hoặc Trả lời ngắn**
    - Nguyên nhân: ngân hàng hiện chưa có câu tf/short, nhưng checkbox vẫn bật.
-   - Sửa: thêm `TYPE_COUNTS`, tắt checkbox dạng có 0 câu và hiển thị số lượng (127/0/6/0).
+   - Sửa: thêm `TYPE_COUNTS`, tắt checkbox dạng có 0 câu và hiển thị số lượng (161/0/6/0).
 
 5. **Dữ liệu thử nghiệm**
    - Các lượt thử nằm trong IndexedDB của trình duyệt test, không nằm trong mã nguồn hoặc file build. Site công khai mới bắt đầu với dữ liệu trống.
@@ -82,7 +82,7 @@ Kiểm tra di động:
 ## 5. Kết quả kiểm thử
 
 - Build production: PASS (`tsc -b && vite build`)
-- Unit test: PASS 11/11
+- Unit test: PASS 13/13
 - Luồng luyện tập, thi thử, nộp bài, xem giải thích, ngân hàng câu sai, thống kê: PASS
 - Tải lại trang và dữ liệu IndexedDB: PASS
 - Di động 390px: không tràn ngang ở các trang đã kiểm tra
