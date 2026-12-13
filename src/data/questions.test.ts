@@ -19,7 +19,7 @@ describe("ngân hàng câu hỏi bổ sung AS2003", () => {
     }
   })
 
-  it("các câu trắc nghiệm đều có 4 phương án và đáp án hợp lệ, có nguồn trang", () => {
+  it("các câu trắc nghiệm có số phương án hợp lệ, đáp án hợp lệ và có nguồn trang", () => {
     const mcq = QUESTIONS.filter((q) => q.type === "mcq")
     expect(mcq.length).toBeGreaterThanOrEqual(161)
     for (const q of mcq) {
