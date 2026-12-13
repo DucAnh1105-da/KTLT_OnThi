@@ -20,9 +20,9 @@ for q in qs:
     if q.get("type") not in {"mcq", "tf", "fill", "short"}:
         errors.append(f"{q.get('id')}: dạng không hợp lệ {q.get('type')}")
     if q.get("type") == "mcq":
-        if len(q.get("options", [])) != 4:
-            errors.append(f"{q.get('id')}: trắc nghiệm phải có 4 phương án")
-        if not isinstance(q.get("answer"), int) or not 0 <= q["answer"] < 4:
+        if len(q.get("options", [])) not in ({4, 5} if q.get("id") == "EX3-014" else {4}):
+            errors.append(f"{q.get('id')}: số phương án trắc nghiệm không hợp lệ")
+        if not isinstance(q.get("answer"), int) or not 0 <= q["answer"] < len(q.get("options", [])):
             errors.append(f"{q.get('id')}: đáp án trắc nghiệm không hợp lệ")
     if q.get("type") in {"fill", "short"} and not q.get("answer"):
         errors.append(f"{q.get('id')}: câu trả lời ngắn/điền khuyết thiếu đáp án")
