@@ -55,7 +55,7 @@ npm run build:pages  # build ra docs/ với base /KTLT_OnThi/ + 404.html
 - `mcq`: 4 phương án, `answer` là chỉ số 0–3.
 - `fill`: `answer` là chuỗi đáp án, có thể có `accept` và `tolerance`.
 - `tf`: hai phương án Đúng/Sai.
-- `short`: có `keywords` và `minRatio`.
+- `short`: chấm theo từ khóa (`keywords`, `minRatio`) hoặc so khớp chính xác nếu không khai báo từ khóa.
 
 Mọi câu nên có `chapter`, `topic`, `cognitive`, `explanation`, `source`, `points`.
 
