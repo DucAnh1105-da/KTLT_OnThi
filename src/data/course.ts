@@ -5,9 +5,9 @@ export const COURSE = {
   description:
     "Ngân hàng câu hỏi và hệ thống luyện tập, thi thử được xây dựng từ tài liệu Kỹ thuật lập trình cơ kỹ thuật: máy tính và lập trình, kiểu dữ liệu, cấu trúc điều khiển, hàm, OOP, NumPy, SciPy, Matplotlib, GUI/File I/O.",
   version: "1.1.0",
-  updatedAt: "12/12/2026",
+  updatedAt: "13/12/2026",
   language: "tiếng Việt",
-  totalQuestions: 167,
+  totalQuestions: 198,
 }
 
 export interface Chapter {
