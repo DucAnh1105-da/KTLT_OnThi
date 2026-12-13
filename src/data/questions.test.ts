@@ -10,8 +10,8 @@ const newIds = [
 
 describe("ngân hàng câu hỏi bổ sung AS2003", () => {
   it("có đủ 198 câu, gồm 167 câu cũ và 31 câu lý thuyết mới", () => {
-    expect(QUESTIONS).toHaveLength(198)
-    expect(COURSE.totalQuestions).toBe(198)
+    expect(QUESTIONS).toHaveLength(212)
+    expect(COURSE.totalQuestions).toBe(212)
     for (const id of newIds) {
       expect(QUESTIONS.some((q) => q.id === id)).toBe(true)
     }
