@@ -185,4 +185,4 @@ function Stat({ label, value, hint }: { label: string; value: string; hint: stri
 
 const COURSE_BADGE = "KTLT-CK"
 const COURSE_DESCRIPTION =
-  "Ngân hàng 167 câu hỏi được trích từ tài liệu Kỹ thuật lập trình cơ kỹ thuật, gồm luyện tập theo chương, thi thử có thời gian, ngân hàng câu sai và thống kê tự động."
+  "Ngân hàng 198 câu hỏi được trích từ tài liệu Kỹ thuật lập trình cơ kỹ thuật, gồm luyện tập theo chương, thi thử có thời gian, ngân hàng câu sai và thống kê tự động."
