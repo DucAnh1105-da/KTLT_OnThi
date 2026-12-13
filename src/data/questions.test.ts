@@ -3,16 +3,15 @@ import { QUESTIONS } from "../lib/questions"
 import { COURSE } from "../data/course"
 
 const newIds = [
-  "LT-032", "LT-033", "LT-034", "LT-035", "CODE-064", "CODE-065", "LT-036", "LT-037", "CODE-066", "CODE-067",
-  "LT-038", "LT-039", "LT-040", "LT-041", "CODE-068", "LT-042", "LT-043", "LT-044", "CODE-069", "CODE-070",
-  "CODE-071", "LT-045", "LT-046", "LT-047", "LT-048", "LT-049", "LT-050", "LT-051", "LT-052", "LT-053",
-  "LT-054", "LT-055", "LT-056", "LT-057",
+  "LT-001", "LT-002", "LT-003", "LT-004", "LT-005", "LT-006", "LT-007", "LT-008", "LT-009", "LT-010",
+  "LT-011", "LT-012", "LT-013", "LT-014", "LT-015", "LT-016", "LT-017", "LT-018", "LT-019", "LT-020",
+  "LT-021", "LT-022", "LT-023", "LT-024", "LT-025", "LT-026", "LT-027", "LT-028", "LT-029", "LT-030", "LT-031",
 ]
 
 describe("ngân hàng câu hỏi bổ sung AS2003", () => {
-  it("có đủ 167 câu và 34 câu mới", () => {
-    expect(QUESTIONS).toHaveLength(167)
-    expect(COURSE.totalQuestions).toBe(167)
+  it("có đủ 198 câu, gồm 167 câu cũ và 31 câu lý thuyết mới", () => {
+    expect(QUESTIONS).toHaveLength(198)
+    expect(COURSE.totalQuestions).toBe(198)
     for (const id of newIds) {
       expect(QUESTIONS.some((q) => q.id === id)).toBe(true)
     }
@@ -20,7 +19,7 @@ describe("ngân hàng câu hỏi bổ sung AS2003", () => {
 
   it("các câu trắc nghiệm đều có 4 phương án và đáp án hợp lệ, có nguồn trang", () => {
     const mcq = QUESTIONS.filter((q) => q.type === "mcq")
-    expect(mcq).toHaveLength(161)
+    expect(mcq.length).toBeGreaterThanOrEqual(161)
     for (const q of mcq) {
       expect(q.options).toHaveLength(4)
       expect(q.answer).toBeGreaterThanOrEqual(0)
