@@ -4206,5 +4206,218 @@
     "explanation": "setattr(object, name, value) gán giá trị value cho thuộc tính name của object. Các thao tác kiểm tra, truy xuất và xóa lần lượt liên quan đến hasattr(), getattr() và delattr().",
     "source": "Lý thuyết KTLT.pdf — tr. 196, mục 9.6.3, Bài 10.27a [LT-031]",
     "points": 1
+  },
+  {
+    "id": "EX3-001",
+    "chapter": "5",
+    "topic": "Thuộc tính lớp và thuộc tính đối tượng",
+    "type": "short",
+    "cognitive": "vận dụng cao",
+    "question": "Đoạn chương trình sau in ra gì?\n\nclass Bag:\n    items = []\n\n    def __init__(self, x):\n        self.items.append(x)\n\na = Bag(1)\nb = Bag(2)\na.items = [9]\nprint(Bag.items, a.items, b.items)",
+    "answer": "[1, 2] [9] [1, 2]",
+    "explanation": "items ban đầu là thuộc tính lớp, nên hai lần khởi tạo đều append vào cùng danh sách Bag.items. Sau đó a.items = [9] tạo thuộc tính instance riêng cho a; b.items vẫn tra cứu thuộc tính lớp.",
+    "solution": "Bag.items = [1, 2]; a.items = [9]; b.items = [1, 2].",
+    "source": "Đề luyện tập 3 – Nâng cao, Phần 1, tr. 1",
+    "points": 1
+  },
+  {
+    "id": "EX3-002",
+    "chapter": "5",
+    "topic": "Tham số mặc định và phạm vi biến",
+    "type": "short",
+    "cognitive": "vận dụng cao",
+    "question": "Đâu là output của chương trình sau?\n\nclass Sample:\n    def __init__(self, a=2, b=None):\n        if b is None:\n            b = a * 3\n        self.u = a + b\n        a, b = b, a\n        self.v = a - b\n\nprint(Sample().v, Sample(b=1).u)",
+    "answer": "4 3",
+    "explanation": "Với Sample(), b=6 nên v=6−2=4. Với Sample(b=1), u=2+1=3. Phép hoán đổi a,b chỉ tác động đến biến cục bộ trong __init__.",
+    "solution": "Sample().v = 4; Sample(b=1).u = 3; kết quả in: 4 3.",
+    "source": "Đề luyện tập 3 – Nâng cao, Phần 1, tr. 1",
+    "points": 1
+  },
+  {
+    "id": "EX3-003",
+    "chapter": "8",
+    "topic": "Matplotlib và đối tượng Axes",
+    "type": "mcq",
+    "cognitive": "vận dụng",
+    "question": "Sau lệnh `fig, ax = plt.subplots(2, 3)`, cách nào truy cập đúng ô đồ thị ở hàng thứ 2, cột thứ 1?",
+    "options": [
+      "ax[1, 0]",
+      "ax[2, 1]",
+      "ax[0, 1]",
+      "ax[3]"
+    ],
+    "answer": 0,
+    "explanation": "Mảng Axes có kích thước 2×3 và được đánh chỉ số từ 0. Hàng thứ 2 có chỉ số 1, cột thứ 1 có chỉ số 0.",
+    "distractor_notes": {
+      "1": "Chỉ số 2 vượt quá số hàng (chỉ có hàng 0 và 1).",
+      "2": "Đây là hàng thứ nhất, cột thứ hai.",
+      "3": "Với mảng Axes hai chiều, cần truy cập bằng hai chỉ số."
+    },
+    "source": "Đề luyện tập 3 – Nâng cao, Phần 1, tr. 1",
+    "points": 1
+  },
+  {
+    "id": "EX3-004",
+    "chapter": "6",
+    "topic": "NumPy – Ghép mảng và shape",
+    "type": "short",
+    "cognitive": "vận dụng cao",
+    "question": "Đoạn chương trình sau in ra gì?\n\nimport numpy as np\nA = np.ones((2, 2), dtype=int)\nB = np.array([[5], [6]])\nC = np.hstack((A, B))\nprint(C.shape, C[:, -1].sum())",
+    "answer": "(2, 3) 11",
+    "explanation": "hstack ghép B vào bên phải A, tạo mảng có 2 hàng và 3 cột. Cột cuối là [5, 6], tổng bằng 11.",
+    "solution": "C = [[1, 1, 5], [1, 1, 6]]; C.shape = (2, 3); tổng cột cuối = 5+6=11.",
+    "source": "Đề luyện tập 3 – Nâng cao, Phần 1, tr. 1",
+    "points": 1
+  },
+  {
+    "id": "EX3-005",
+    "chapter": "6",
+    "topic": "NumPy – Boolean indexing và slicing",
+    "type": "short",
+    "cognitive": "vận dụng cao",
+    "question": "Kết quả của chương trình sau là gì?\n\nimport numpy as np\nA = np.arange(10)\nA[A % 3 == 0] = -A[A % 3 == 0]\nprint(A[::3])",
+    "answer": "[ 0 -3 -6 -9]",
+    "explanation": "Các phần tử có chỉ số chia hết cho 3 và giá trị chia hết cho 3 được đổi dấu. A trở thành [0, 1, 2, -3, 4, 5, -6, 7, 8, -9]. Slice A[::3] lấy các phần tử tại chỉ số 0, 3, 6, 9.",
+    "solution": "A[::3] = [0, -3, -6, -9].",
+    "source": "Đề luyện tập 3 – Nâng cao, Phần 1, tr. 1",
+    "points": 1
+  },
+  {
+    "id": "EX3-006",
+    "chapter": "6",
+    "topic": "NumPy – Broadcasting và sum",
+    "type": "short",
+    "cognitive": "vận dụng cao",
+    "question": "Kết quả của chương trình sau là gì?\n\nimport numpy as np\nA = np.array([1, 2, 3])\nB = np.array([[10], [20]])\nprint((A + B).sum(axis=1))",
+    "answer": "[36 66]",
+    "explanation": "Broadcasting tạo [[11, 12, 13], [21, 22, 23]]. Tổng theo axis=1 là tổng từng hàng: 36 và 66.",
+    "solution": "(A+B) = [[11,12,13],[21,22,23]]; kết quả [36, 66].",
+    "source": "Đề luyện tập 3 – Nâng cao, Phần 1, tr. 1",
+    "points": 1
+  },
+  {
+    "id": "EX3-007",
+    "chapter": "5",
+    "topic": "OOP – Nạp chồng toán tử",
+    "type": "short",
+    "cognitive": "vận dụng cao",
+    "question": "Đâu là output của chương trình dưới đây?\n\nclass Point:\n    def __init__(self, x=0, y=0):\n        self.x = x\n        self.y = y\n\n    def __add__(self, other):\n        self.x += other.x\n        self.y += other.y\n        return self\n\np1 = Point(1, 2)\np2 = Point(3, 4)\np3 = p1 + p2 + p2\nprint(p1.x, p3.y, p1 is p3)",
+    "answer": "7 10 True",
+    "explanation": "__add__ thay đổi trực tiếp self rồi trả về chính self. Sau hai phép cộng, p1 có tọa độ (7,10), và p3 tham chiếu cùng đối tượng với p1.",
+    "solution": "Lần cộng thứ nhất: p1=(4,6); lần thứ hai: p1=(7,10); p3 is p1 là True.",
+    "source": "Đề luyện tập 3 – Nâng cao, Phần 1, tr. 2",
+    "points": 1
+  },
+  {
+    "id": "EX3-008",
+    "chapter": "2",
+    "topic": "List – Mutable và phép gán",
+    "type": "short",
+    "cognitive": "vận dụng cao",
+    "question": "Kết quả của đoạn code sau là gì?\n\ndef f(lst):\n    lst += [1]\n    lst = lst * 2\n    lst.append(0)\n    return lst\n\na = [5]\nb = f(a)\nprint(a, b)",
+    "answer": "[5, 1] [5, 1, 5, 1, 0]",
+    "explanation": "lst += [1] cập nhật list ban đầu tại chỗ nên a thành [5,1]. Sau đó lst = lst * 2 tạo list mới, rồi append(0) chỉ tác động lên list mới trả về b.",
+    "solution": "a = [5,1]; b = [5,1,5,1,0].",
+    "source": "Đề luyện tập 3 – Nâng cao, Phần 1, tr. 2",
+    "points": 1
+  },
+  {
+    "id": "EX3-009",
+    "chapter": "6",
+    "topic": "NumPy – linspace và reshape",
+    "type": "short",
+    "cognitive": "vận dụng cao",
+    "question": "Kết quả của đoạn chương trình sau là gì?\n\nimport numpy as np\nx = np.linspace(0, 1, 6)\ny = x.reshape(2, 3)\nprint(y[:, 1])",
+    "answer": "[0.2 0.8]",
+    "explanation": "linspace tạo 6 giá trị [0, 0.2, 0.4, 0.6, 0.8, 1]. Sau reshape thành 2×3, lấy cột có chỉ số 1 được [0.2, 0.8].",
+    "solution": "y = [[0,0.2,0.4],[0.6,0.8,1]]; y[:,1] = [0.2,0.8].",
+    "source": "Đề luyện tập 3 – Nâng cao, Phần 1, tr. 2",
+    "points": 1
+  },
+  {
+    "id": "EX3-010",
+    "chapter": "6",
+    "topic": "NumPy – where và sum",
+    "type": "short",
+    "cognitive": "vận dụng cao",
+    "question": "Đoạn chương trình sau in ra gì?\n\nimport numpy as np\nA = np.array([[3, -1, 4],\n              [-2, 5, -6]])\nprint(np.where(A > 0, A, 0).sum(axis=0))",
+    "answer": "[3 5 4]",
+    "explanation": "np.where giữ lại phần tử dương và thay phần tử không dương bằng 0, thu được [[3,0,4],[0,5,0]]. sum(axis=0) tính tổng theo từng cột.",
+    "solution": "Kết quả theo ba cột lần lượt là 3, 5, 4.",
+    "source": "Đề luyện tập 3 – Nâng cao, Phần 1, tr. 2",
+    "points": 1
+  },
+  {
+    "id": "EX3-011",
+    "chapter": "8",
+    "topic": "Matplotlib – Các lệnh plot",
+    "type": "mcq",
+    "cognitive": "vận dụng",
+    "question": "Đoạn chương trình sau vẽ ra gì?\n\nimport matplotlib.pyplot as plt\nx = [1, 2, 3]\nplt.plot(x, [1, 4, 9], 'go')\nplt.plot(x, [2, 2, 2], 'k-')\nplt.show()",
+    "options": [
+      "Một đường liền nét màu xanh lá qua 3 điểm và một đường nét đứt màu đen",
+      "3 điểm tròn màu xanh lá (không nối) và một đường thẳng nằm ngang màu đen tại y = 2",
+      "Chỉ có đường màu đen vì lệnh plot sau ghi đè lệnh plot trước",
+      "Báo lỗi vì gọi plt.plot() hai lần"
+    ],
+    "answer": 1,
+    "explanation": "'go' biểu diễn marker hình tròn màu xanh lá (green circles), không nối các điểm. 'k-' biểu diễn đường liền màu đen. Hai lần gọi plot thêm hai đối tượng lên cùng Axes, không ghi đè nhau.",
+    "distractor_notes": {
+      "0": "'go' không chỉ định đường nối; 'k-' là nét liền chứ không phải nét đứt.",
+      "2": "Các lần gọi plot liên tiếp thêm các đối tượng đồ họa vào cùng Axes.",
+      "3": "Matplotlib cho phép gọi plot nhiều lần trên cùng Axes."
+    },
+    "source": "Đề luyện tập 3 – Nâng cao, Phần 1, tr. 2",
+    "points": 1
+  },
+  {
+    "id": "EX3-012",
+    "chapter": "6",
+    "topic": "NumPy – View và chia sẻ dữ liệu",
+    "type": "short",
+    "cognitive": "vận dụng cao",
+    "question": "Kết quả của chương trình sau là gì?\n\nimport numpy as np\nA = np.array([[1, 2],\n              [3, 4]])\nB = A.ravel()\nC = A[0]\nB[1] = 20\nC[0] = 10\nprint(A.sum())",
+    "answer": "37",
+    "explanation": "Với mảng liên tục này, ravel() trả về view của A; A[0] cũng là view của hàng đầu. Vì vậy B[1]=20 cập nhật A[0,1], C[0]=10 cập nhật A[0,0]. A trở thành [[10,20],[3,4]], tổng là 37.",
+    "solution": "A.sum() = 10+20+3+4 = 37.",
+    "source": "Đề luyện tập 3 – Nâng cao, Phần 1, tr. 3",
+    "points": 1
+  },
+  {
+    "id": "EX3-013",
+    "chapter": "5",
+    "topic": "OOP – Kế thừa và đa hình",
+    "type": "short",
+    "cognitive": "vận dụng cao",
+    "question": "Kết quả của đoạn chương trình sau là gì?\n\nclass P:\n    def __init__(self):\n        self.val = self.f()\n\n    def f(self):\n        return 1\n\nclass Q(P):\n    def f(self):\n        return super().f() + 10\n\nprint(Q().val)",
+    "answer": "11",
+    "explanation": "Khi tạo Q(), phương thức __init__ kế thừa từ P được gọi. Lời gọi self.f() được phân giải động đến Q.f; super().f() gọi P.f trả về 1, sau đó cộng 10.",
+    "solution": "Q().val = 1 + 10 = 11.",
+    "source": "Đề luyện tập 3 – Nâng cao, Phần 1, tr. 3",
+    "points": 1
+  },
+  {
+    "id": "EX3-014",
+    "chapter": "5",
+    "topic": "OOP – Đóng gói và name mangling",
+    "type": "mcq",
+    "cognitive": "thông hiểu",
+    "question": "Trong một lớp, thuộc tính được đặt tên bắt đầu bằng hai dấu gạch dưới (ví dụ `self.__price`) có đặc điểm gì?",
+    "options": [
+      "Không thể truy cập ở bất kỳ đâu, kể cả bên trong lớp",
+      "Bị đổi tên thành `_TenLop__price`, nên lệnh `obj.__price` từ bên ngoài lớp sẽ báo lỗi AttributeError",
+      "Tự động trở thành thuộc tính dùng chung của lớp (class attribute)",
+      "Là một phương thức đặc biệt giống `__init__`",
+      "Các đáp án trên đều sai"
+    ],
+    "answer": 1,
+    "explanation": "Tên thuộc tính có hai dấu gạch dưới ở đầu (không kết thúc bằng hai dấu gạch dưới) được name mangling thành dạng _TênLớp__tên. Đây không phải cơ chế private tuyệt đối.",
+    "distractor_notes": {
+      "0": "Thuộc tính vẫn truy cập được bên trong lớp bằng tên đã khai báo và có thể truy cập qua tên đã bị mangling.",
+      "2": "Hai dấu gạch dưới không biến thuộc tính instance thành class attribute.",
+      "3": "Đây là quy tắc đổi tên thuộc tính, không phải phương thức đặc biệt."
+    },
+    "source": "Đề luyện tập 3 – Nâng cao, Phần 1, tr. 3",
+    "points": 1
   }
 ]
