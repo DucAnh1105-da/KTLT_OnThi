@@ -7,7 +7,7 @@ export const COURSE = {
   version: "1.1.0",
   updatedAt: "13/12/2026",
   language: "tiếng Việt",
-  totalQuestions: 198,
+  totalQuestions: 212,
 }
 
 export interface Chapter {
