@@ -41,6 +41,8 @@ export interface ExamItem {
   distractor_notes?: Record<number, string>
   keywords?: string[]
   minRatio?: number
+  accept?: string[]
+  tolerance?: number
 }
 
 export type AnswerValue = number | string | null
