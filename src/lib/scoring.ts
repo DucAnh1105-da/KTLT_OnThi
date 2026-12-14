@@ -101,6 +101,8 @@ export function makeItem(question: Question): ExamItem {
     distractor_notes: question.distractor_notes,
     keywords: question.keywords,
     minRatio: question.minRatio,
+    accept: question.accept,
+    tolerance: question.tolerance,
   }
 }
 
@@ -197,10 +199,10 @@ export function gradeExamItem(item: ExamItem, selected: AnswerValue): GradeResul
     const asNumber = toNumber(selected)
     const target = toNumber(item.answer as string | number)
     if (asNumber !== null && target !== null) {
-      const correct = numericEqual(asNumber, target, 1e-6)
+      const correct = numericEqual(asNumber, target, item.tolerance ?? 1e-6)
       return { correct, points: correct ? maxPoints : 0, maxPoints }
     }
-    const accepted = [String(item.answer)]
+    const accepted = [String(item.answer), ...(item.accept ?? [])]
     const norm = normalizeText(String(selected))
     const correct = accepted.some((a) => normalizeText(a) === norm)
     return { correct, points: correct ? maxPoints : 0, maxPoints }
