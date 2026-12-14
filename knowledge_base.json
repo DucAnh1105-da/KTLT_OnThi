@@ -7,7 +7,7 @@
     "version": "1.0.0",
     "updatedAt": "13/12/2026",
     "language": "tiếng Việt",
-    "totalQuestions": 212,
+    "totalQuestions": 224,
     "chapters": 9,
     "sourceDocument": {
       "file": "Lý thuyết KTLT.pdf",
@@ -501,7 +501,7 @@
       "number": "5",
       "title": "Lập trình hướng đối tượng (OOP)",
       "pageRange": "tr. 92–111",
-      "questionCount": 35,
+      "questionCount": 39,
       "topics": [
         {
           "name": "Class và Object",
@@ -667,9 +667,10 @@
         },
         {
           "name": "Thuộc tính lớp và thuộc tính đối tượng",
-          "questionCount": 1,
+          "questionCount": 2,
           "questionIds": [
-            "EX3-001"
+            "EX3-001",
+            "DE2-001"
           ]
         },
         {
@@ -699,6 +700,27 @@
           "questionIds": [
             "EX3-014"
           ]
+        },
+        {
+          "name": "Constructor và tham số mặc định",
+          "questionCount": 1,
+          "questionIds": [
+            "DE2-002"
+          ]
+        },
+        {
+          "name": "OOP – Nạp chồng toán tử __sub__",
+          "questionCount": 1,
+          "questionIds": [
+            "DE2-007"
+          ]
+        },
+        {
+          "name": "OOP – Kế thừa, overriding và super()",
+          "questionCount": 1,
+          "questionIds": [
+            "DE2-012"
+          ]
         }
       ],
       "source": "Lý thuyết KTLT.pdf"
@@ -707,7 +729,7 @@
       "number": "6",
       "title": "Tính toán số với NumPy",
       "pageRange": "tr. 115–137",
-      "questionCount": 27,
+      "questionCount": 33,
       "topics": [
         {
           "name": "NumPy và ndarray",
@@ -861,6 +883,48 @@
           "questionIds": [
             "EX3-012"
           ]
+        },
+        {
+          "name": "NumPy – Ghép mảng theo chiều ngang",
+          "questionCount": 1,
+          "questionIds": [
+            "DE2-004"
+          ]
+        },
+        {
+          "name": "NumPy – Boolean indexing",
+          "questionCount": 1,
+          "questionIds": [
+            "DE2-005"
+          ]
+        },
+        {
+          "name": "NumPy – Ghép mảng và tính tổng theo trục",
+          "questionCount": 1,
+          "questionIds": [
+            "DE2-006"
+          ]
+        },
+        {
+          "name": "NumPy – linspace và slicing",
+          "questionCount": 1,
+          "questionIds": [
+            "DE2-008"
+          ]
+        },
+        {
+          "name": "NumPy – Boolean indexing và sum theo trục",
+          "questionCount": 1,
+          "questionIds": [
+            "DE2-009"
+          ]
+        },
+        {
+          "name": "NumPy – flatten và sao chép dữ liệu",
+          "questionCount": 1,
+          "questionIds": [
+            "DE2-011"
+          ]
         }
       ],
       "source": "Lý thuyết KTLT.pdf"
@@ -965,7 +1029,7 @@
       "number": "8",
       "title": "Trực quan hóa dữ liệu với Matplotlib",
       "pageRange": "tr. 159–175",
-      "questionCount": 16,
+      "questionCount": 18,
       "topics": [
         {
           "name": "Giới thiệu Matplotlib",
@@ -1077,6 +1141,20 @@
           "questionCount": 1,
           "questionIds": [
             "EX3-011"
+          ]
+        },
+        {
+          "name": "Matplotlib – Subplots",
+          "questionCount": 1,
+          "questionIds": [
+            "DE2-003"
+          ]
+        },
+        {
+          "name": "Matplotlib – Định dạng đường plot",
+          "questionCount": 1,
+          "questionIds": [
+            "DE2-010"
           ]
         }
       ],
