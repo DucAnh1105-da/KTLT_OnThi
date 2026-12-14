@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest"
-import { gradeQuestion, normalizeText, numericEqual } from "./scoring"
+import { gradeExamItem, gradeQuestion, makeItem, normalizeText, numericEqual } from "./scoring"
 import type { Question } from "../types"
 
 const base: Question = {
@@ -36,6 +36,35 @@ describe("gradeQuestion", () => {
     expect(gradeQuestion(fill, " 175 ").correct).toBe(true)
     expect(gradeQuestion(fill, "175.005").correct).toBe(true)
     expect(gradeQuestion(fill, "176").correct).toBe(false)
+  })
+
+  it("chấm câu điền khuyết trong lượt thi với đáp án thay thế và dung sai", () => {
+    const fill: Question = {
+      ...base,
+      id: "TEST-EXAM-FILL",
+      type: "fill",
+      options: [],
+      answer: "175",
+      accept: ["175.0", "1.75e2"],
+      tolerance: 0.01,
+    }
+    const item = makeItem(fill)
+    expect(item.accept).toEqual(fill.accept)
+    expect(item.tolerance).toBe(0.01)
+    expect(gradeExamItem(item, " 175.0 ").correct).toBe(true)
+    expect(gradeExamItem(item, "175.005").correct).toBe(true)
+    expect(gradeExamItem(item, "176").correct).toBe(false)
+  })
+
+  it("chấm câu điền khuyết khi đáp án tương đương chỉ khác khoảng trắng", () => {
+    const fill: Question = {
+      ...base,
+      id: "TEST-SPACE",
+      type: "fill",
+      options: [],
+      answer: "a+b=c",
+    }
+    expect(gradeExamItem(makeItem(fill), " a + b = c ").correct).toBe(true)
   })
 
   it("chấm trả lời ngắn theo từ khóa", () => {
