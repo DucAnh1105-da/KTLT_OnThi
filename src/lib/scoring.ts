@@ -7,6 +7,7 @@ export function normalizeText(value: string): string {
     .replace(/\u00a0/g, " ")
     .trim()
     .replace(/\s+/g, " ")
+    .replace(/\s*([.,;:!?()[\]{}=+\-*/<>%&|^~])\s*/g, "$1")
 }
 
 export function toNumber(value: AnswerValue): number | null {
