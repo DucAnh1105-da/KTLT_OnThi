@@ -1,6 +1,6 @@
 # Ôn thi Kỹ thuật lập trình cơ kỹ thuật
 
-Ứng dụng web tiếng Việt để luyện tập và thi thử từ ngân hàng 212 câu hỏi trích từ tài liệu lý thuyết và báo cáo AS2003.
+Ứng dụng web tiếng Việt để luyện tập và thi thử từ ngân hàng 224 câu hỏi trích từ tài liệu lý thuyết và báo cáo AS2003.
 
 - Trang: https://ducanh1105-da.github.io/KTLT_OnThi/
 - Mã nguồn: https://github.com/DucAnh1105-da/KTLT_OnThi
@@ -34,7 +34,7 @@ npm run build:pages  # build ra docs/ với base /KTLT_OnThi/ + 404.html
 
 ## Cấu trúc chính
 
-- `src/data/questions.json` — ngân hàng 212 câu hỏi.
+- `src/data/questions.json` — ngân hàng 224 câu hỏi.
 - `src/lib/scoring.ts` — chấm điểm, trộn phương án, hoàn tất lượt.
 - `src/lib/build.ts` — chọn câu và tạo lượt luyện/thi.
 - `src/lib/db.ts` — IndexedDB (lượt làm bài, ngân hàng câu sai).
