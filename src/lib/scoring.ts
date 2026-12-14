@@ -6,6 +6,8 @@ export function normalizeText(value: string): string {
     .toLowerCase()
     .replace(/\u00a0/g, " ")
     .trim()
+    // Với kết quả kiểu list của Python, dấu ngoặc vuông ngoài cùng là tùy chọn.
+    .replace(/^\[(.*)\]$/s, "$1")
     .replace(/\s+/g, " ")
     .replace(/\s*(,|\.|;|:|!|\?|\(|\)|\[|\]|\{|\}|=|\+|-|\*|\/|<|>|%|&|\||\^|~)\s*/g, "$1")
 }
