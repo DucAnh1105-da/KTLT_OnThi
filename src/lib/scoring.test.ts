@@ -83,6 +83,8 @@ describe("gradeQuestion", () => {
 
   it("chuẩn hóa Unicode và khoảng trắng", () => {
     expect(normalizeText("  NumPy   Arrays ")).toBe("numpy arrays")
+    expect(normalizeText("a + b =  c")).toBe("a+b=c")
+    expect(normalizeText("Hello ,   World !")).toBe("hello,world!")
     expect(numericEqual(0.1 + 0.2, 0.3)).toBe(true)
   })
 })
