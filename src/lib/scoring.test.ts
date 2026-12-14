@@ -65,6 +65,10 @@ describe("gradeQuestion", () => {
       answer: "a+b=c",
     }
     expect(gradeExamItem(makeItem(fill), " a + b = c ").correct).toBe(true)
+    const listFill: Question = { ...fill, id: "TEST-LIST", answer: "[1, 2, 3]" }
+    expect(gradeQuestion(listFill, "1, 2, 3").correct).toBe(true)
+    expect(gradeExamItem(makeItem(listFill), "1,2,3").correct).toBe(true)
+    expect(gradeExamItem(makeItem(listFill), "[1,2,3]").correct).toBe(true)
   })
 
   it("chấm trả lời ngắn theo từ khóa", () => {
@@ -83,6 +87,8 @@ describe("gradeQuestion", () => {
 
   it("chuẩn hóa Unicode và khoảng trắng", () => {
     expect(normalizeText("  NumPy   Arrays ")).toBe("numpy arrays")
+    expect(normalizeText("[1, 2, 3]")).toBe(normalizeText("1, 2, 3"))
+    expect(normalizeText("[1, [2, 3], 4]")).toBe(normalizeText("1, [2, 3], 4"))
     expect(normalizeText("a + b =  c")).toBe("a+b=c")
     expect(normalizeText("Hello ,   World !")).toBe("hello,world!")
     expect(numericEqual(0.1 + 0.2, 0.3)).toBe(true)
